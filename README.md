@@ -72,7 +72,7 @@ Apify is a full-stack web scraping and browser automation platform that enables 
 
 Everything profiled for Apify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apify/](https://apis.io/providers/apify/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (42)
 
 - [Apify Actor Runs API](https://apis.io/apis/apify/apify-actor-runs-api/) — Monitor and manage Actor run executions.
 - [Apify Actors API](https://apis.io/apis/apify/apify-actors-api/) — Manage and run Apify Actors.
@@ -80,10 +80,52 @@ Everything profiled for Apify is published on APIs.io rather than in this reposi
 - [Apify Key-Value Stores API](https://apis.io/apis/apify/apify-key-value-stores-api/) — Manage persistent key-value storage.
 - [Apify Request Queues API](https://apis.io/apis/apify/apify-request-queues-api/) — Manage URL queues for web crawling.
 - [Apify Users API](https://apis.io/apis/apify/apify-users-api/) — User and account management.
+- [Apify Actor builds API](https://apis.io/apis/apify/apify-actor-builds-api/) — The API endpoints described in this section enable you to manage, and delete Apify Actor builds. Note that if any returned build object contains usage in…
+- [Apify Actor tasks API](https://apis.io/apis/apify/apify-actor-tasks-api/) — The API endpoints described in this section enable you to create, manage, delete, and run Apify Actor tasks. For more information, see the Actor tasks…
+- [Apify Actors/Actor builds API](https://apis.io/apis/apify/apify-actors-actor-builds-api/) — The API endpoints in this section allow you to manage your Apify Actors builds.
+- [Apify Actors/Actor runs API](https://apis.io/apis/apify/apify-actors-actor-runs-api/) — The API endpoints in this section allow you to manage your Apify Actors runs. Some API endpoints return run objects. If a run object includes usage costs in…
+- [Apify Actors/Actor versions API](https://apis.io/apis/apify/apify-actors-actor-versions-api/) — The API endpoints in this section allow you to manage your Apify Actors versions. - The version object contains the source code of a specific version of an…
+- [Apify Actors/Webhook collection API](https://apis.io/apis/apify/apify-actors-webhook-collection-api/) — The API endpoint in this section allows you to get a list of webhooks of a specific Actor.
+- [Apify Default dataset API](https://apis.io/apis/apify/apify-default-dataset-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor run's default dataset without the need to resolve the…
+- [Apify Default key-value store API](https://apis.io/apis/apify/apify-default-key-value-store-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor run's default key-value store without the need to resolve…
+- [Apify Default request queue API](https://apis.io/apis/apify/apify-default-request-queue-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor run's default request queue without the need to resolve…
+- [Apify Last Actor run's abort API](https://apis.io/apis/apify/apify-last-actor-run-s-abort-api/) — The API endpoint described in this section is a convenience endpoint that aborts the Actor's last run. Same as of functionality described in: Abort run
+- [Apify Last Actor run's default dataset API](https://apis.io/apis/apify/apify-last-actor-run-s-default-dataset-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor's last run's default dataset without the need to resolve…
+- [Apify Last Actor run's default key-value store API](https://apis.io/apis/apify/apify-last-actor-run-s-default-key-value-store-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor's last run's default key-value store without the need to…
+- [Apify Last Actor run's default request queue API](https://apis.io/apis/apify/apify-last-actor-run-s-default-request-queue-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor's last run's default request queue without the need to…
+- [Apify Last Actor run's log API](https://apis.io/apis/apify/apify-last-actor-run-s-log-api/) — The API endpoint described in this section is convenience endpoint that provides access to last Actor run's log. Same as of functionality described in: Logs
+- [Apify Last Actor run's metamorph API](https://apis.io/apis/apify/apify-last-actor-run-s-metamorph-api/) — The API endpoint described in this section is a convenience endpoint that metamorphs the Actor's last run into a run of another Actor. Same as of…
+- [Apify Last Actor run's reboot API](https://apis.io/apis/apify/apify-last-actor-run-s-reboot-api/) — The API endpoint described in this section is a convenience endpoint that reboots the Actor's last run. Same as of functionality described in: Reboot run
+- [Apify Last Actor task run's abort API](https://apis.io/apis/apify/apify-last-actor-task-run-s-abort-api/) — The API endpoint described in this section is a convenience endpoint that aborts the Actor task's last run. Same as of functionality described in: Abort run
+- [Apify Last Actor task run's default dataset API](https://apis.io/apis/apify/apify-last-actor-task-run-s-default-dataset-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor task's last run's default dataset without the need to…
+- [Apify Last Actor task run's default key-value store API](https://apis.io/apis/apify/apify-last-actor-task-run-s-default-key-value-store-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor task's last run's default key-value store without the…
+- [Apify Last Actor task run's default request queue API](https://apis.io/apis/apify/apify-last-actor-task-run-s-default-request-queue-api/) — The API endpoints described in this section are convenience endpoints that provide access to Actor task's last run's default request queue without the need…
+- [Apify Last Actor task run's log API](https://apis.io/apis/apify/apify-last-actor-task-run-s-log-api/) — The API endpoint described in this section is convenience endpoint that provides access to last Actor task run's log. Same as of functionality described in:…
+- [Apify Last Actor task run's metamorph API](https://apis.io/apis/apify/apify-last-actor-task-run-s-metamorph-api/) — The API endpoint described in this section is a convenience endpoint that metamorphs the Actor task's last run into a run of another Actor. Same as of…
+- [Apify Last Actor task run's reboot API](https://apis.io/apis/apify/apify-last-actor-task-run-s-reboot-api/) — The API endpoint described in this section is a convenience endpoint that reboots the Actor task's last run. Same as of functionality described in: Reboot run
+- [Apify Logs API](https://apis.io/apis/apify/apify-logs-api/) — The API endpoints described in this section are used the download the logs generated by Actor builds and runs. Note that only the trailing 5M characters of…
+- [Apify Schedules API](https://apis.io/apis/apify/apify-schedules-api/) — This section describes API endpoints for managing schedules. Schedules are used to automatically start your Actors at certain times. Each schedule can be…
+- [Apify Storage/Datasets API](https://apis.io/apis/apify/apify-storage-datasets-api/) — This section describes API endpoints to manage Datasets. Dataset is a storage for structured data, where each record stored has the same attributes, such as…
+- [Apify Storage/Key-value stores API](https://apis.io/apis/apify/apify-storage-key-value-stores-api/) — This section describes API endpoints to manage Key-value stores. Key-value store is a simple storage for saving and reading data records or files. Each data…
+- [Apify Storage/Request queues API](https://apis.io/apis/apify/apify-storage-request-queues-api/) — This section describes API endpoints to create, manage, and delete request queues. Request queue is a storage for a queue of HTTP URLs to crawl, which is…
+- [Apify Storage/Request queues/Requests API](https://apis.io/apis/apify/apify-storage-request-queues-requests-api/) — This section describes API endpoints to create, manage, and delete requests within request queues. Request queue is a storage for a queue of HTTP URLs to…
+- [Apify Storage/Request queues/Requests locks API](https://apis.io/apis/apify/apify-storage-request-queues-requests-locks-api/) — This section describes API endpoints to create, manage, and delete request locks within request queues. Request queue is a storage for a queue of HTTP URLs…
+- [Apify Store API](https://apis.io/apis/apify/apify-store-api/) — Apify Store is home to thousands of public Actors available to the Apify community. The API endpoints described in this section are used to retrieve these…
+- [Apify Tools API](https://apis.io/apis/apify/apify-tools-api/) — The API endpoints described in this section let you test your proxy connection. For details, see the Apify Proxy.
+- [Apify Tools/Encoding API](https://apis.io/apis/apify/apify-tools-encoding-api/) — The API endpoints described in this section provide utility tools for encoding and decoding data.
+- [Apify Users/Usage API](https://apis.io/apis/apify/apify-users-usage-api/) — The API endpoints described in this section return your account's usage for the current monthly cycle and let you view and update your account limits. For…
+- [Apify Webhooks/Webhook dispatches API](https://apis.io/apis/apify/apify-webhooks-webhook-dispatches-api/) — This section describes API endpoints to get webhook dispatches.
+- [Apify Webhooks/Webhooks API](https://apis.io/apis/apify/apify-webhooks-webhooks-api/) — This section describes API endpoints to manage webhooks. Webhooks provide an easy and reliable way to configure the Apify platform to carry out an action…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Apify Webhooks](https://apis.io/asyncapis/apify/apify-webhooks/)
 
 #### MCP servers (2)
 
@@ -108,14 +150,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Apify Agentic Access](https://apis.io/agentic-access/apify/apify-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (64)
 
 The data models the API reads and writes.
 
+- [AccountLimitsResponse](https://apis.io/schemas/apify/apify-account-limits-response/)
 - [Actor](https://apis.io/schemas/apify/apify-actor/)
+- [AddRequestResponse](https://apis.io/schemas/apify/apify-add-request-response/)
+- [BatchAddResponse](https://apis.io/schemas/apify/apify-batch-add-response/)
+- [BatchDeleteResponse](https://apis.io/schemas/apify/apify-batch-delete-response/)
+- [BrowserInfoResponse](https://apis.io/schemas/apify/apify-browser-info-response/)
+- [BuildResponse](https://apis.io/schemas/apify/apify-build-response/)
+- [CreateOrUpdateScheduleRequest](https://apis.io/schemas/apify/apify-create-or-update-schedule-request/)
+- [CreateTaskRequest](https://apis.io/schemas/apify/apify-create-task-request/)
+- [CreateVersionRequest](https://apis.io/schemas/apify/apify-create-version-request/)
+- [CreateWebhookRequest](https://apis.io/schemas/apify/apify-create-webhook-request/)
 - [Dataset](https://apis.io/schemas/apify/apify-dataset/)
+- [DatasetResponse](https://apis.io/schemas/apify/apify-dataset-response/)
+- [DatasetStatisticsResponse](https://apis.io/schemas/apify/apify-dataset-statistics-response/)
+- [DecodeAndVerifyRequest](https://apis.io/schemas/apify/apify-decode-and-verify-request/)
+- [DecodeAndVerifyResponse](https://apis.io/schemas/apify/apify-decode-and-verify-response/)
+- [EncodeAndSignResponse](https://apis.io/schemas/apify/apify-encode-and-sign-response/)
+- [EnvVarRequest](https://apis.io/schemas/apify/apify-env-var-request/)
 - [KeyValueStore](https://apis.io/schemas/apify/apify-key-value-store/)
-- [Run](https://apis.io/schemas/apify/apify-run/)
+- [KeyValueStoreResponse](https://apis.io/schemas/apify/apify-key-value-store-response/)
+- [ListOfBuildsResponse](https://apis.io/schemas/apify/apify-list-of-builds-response/)
+- [ListOfDatasetsResponse](https://apis.io/schemas/apify/apify-list-of-datasets-response/)
+- [ListOfEnvVarsResponse](https://apis.io/schemas/apify/apify-list-of-env-vars-response/)
+- [ListOfKeyValueStoresResponse](https://apis.io/schemas/apify/apify-list-of-key-value-stores-response/)
+- [ListOfKeysResponse](https://apis.io/schemas/apify/apify-list-of-keys-response/)
+- …and 39 more published on APIs.io
 
 #### JSON Structure (4)
 
@@ -164,12 +228,13 @@ Postman and Open Collection request collections.
 - [Apify Actor Runs Request Queues API](https://apis.io/collections/apify/postman-apify-request-queues-api/)
 - [Apify Actor Runs Users API](https://apis.io/collections/apify/postman-apify-users-api/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Apify — apify docs rules](https://apis.io/rules/apify/apify-apify-docs-spectral-rules/)
 - [Apify — jsonschema rules](https://apis.io/rules/apify/apify-jsonschema-spectral-rules/)
+- [Apify API Rules](https://apis.io/rules/apify/apify-rules/)
 - [Apify API Rules](https://apis.io/rules/apify/apify-spectral-rules/)
 
 #### Security (3)
@@ -205,25 +270,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://apify.com)
 - [Documentation](https://docs.apify.com)
 - [Getting started](https://docs.apify.com/api/v2/getting-started)
+- [API reference](https://docs.apify.com/api)
 - [Pricing](https://apify.com/pricing)
 - [Support](https://help.apify.com)
 - [Blog](https://blog.apify.com)
+- [Security](https://docs.apify.com/security/vulnerability-disclosure)
+- [Trust centre](https://trust.apify.com/)
+- [Privacy policy](https://apify.com/privacy-policy)
 - [GitHub](https://github.com/apify)
+- [Status](https://status.apify.com/)
 
 ## API Evangelist rating
 
-**Kin Score 36.9** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.3** — developing · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 80.0 |
-| Contract quality | 26.6 |
-| Contract governance | 13.6 |
-| Operational transparency | 21.1 |
+| Discoverability | 75.0 |
+| Contract quality | 70.1 |
+| Contract governance | 6.1 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 62.4 |
-| Access clarity | 25.0 |
+| Access clarity | 25.5 |
 
-**Agent readiness 53.9** — agent-ready (gated down from agent-native)
+**Agent readiness 56.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -233,13 +303,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | deployed |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -248,6 +318,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
